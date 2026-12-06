@@ -6,7 +6,7 @@
 
 ## My contribution (2017)
 
-Implemented custom chat background images, including randomized selection per chat when multiple images are configured. The change spans settings, the visual configuration screen and Xposed hooks. See the [original contribution](https://github.com/alroy214/XKik/commit/1f741697680406ec47570eac4afa953a2f595c02). This describes historical code, not verified current compatibility.
+Implemented custom chat background images, including randomized selection per chat when multiple images are configured. The change spans settings, the visual configuration screen and Xposed hooks. This describes historical code, not verified current compatibility.
 
 ## Historical compatibility
 
