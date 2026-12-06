@@ -6,7 +6,9 @@
 
 ## My contribution (2017)
 
-Implemented custom chat background images, including randomized selection per chat when multiple images are configured. The change spans settings, the visual configuration screen and Xposed hooks. This describes historical code, not verified current compatibility.
+Implemented a chat-background customization feature spanning persisted settings, the visual configuration UI and Xposed runtime hooks. Multiple selected images can be randomized per chat. The contribution integrates a user-facing setting into the behavior of an existing third-party Android application rather than modifying its source directly.
+
+This is a contribution to the historical upstream project, not a claim of authorship of the entire module or current compatibility.
 
 ## Historical compatibility
 
@@ -50,6 +52,6 @@ Current Android and Kik compatibility has not been verified.
 * Add smiley by ID (See <a href="https://github.com/xkik-dev/XKik/wiki/Smileys">here</a> for more about that)
 * Smiley manager for added smileys
 
-<br>
-<h3>KIK is the property of KIK INTERACTIVE INC. XKik is in no way affiliated with, authorized, maintained, 
-sponsored or endorsed by KIK INTERACTIVE INC or any of its affiliates or subsidiaries. This is an independent application.</h3>
+## Attribution
+
+Kik is a third-party product. XKik is independent and is not affiliated with, authorized, maintained, sponsored or endorsed by Kik Interactive Inc. or its affiliates.
