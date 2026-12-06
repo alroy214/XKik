@@ -2,26 +2,30 @@
 
 > Historical Xposed module for Kik. Preserved for reference; the compatibility information and features below describe the original project, not current Kik or Android support. Original upstream: [xkik-dev/XKik](https://github.com/xkik-dev/XKik). See [LICENSE](LICENSE) for GPL-3.0 terms.
 
-Tweaks for Kik using Xposed framework
+![Android](https://img.shields.io/badge/Android-Xposed-3DDC84) ![Status](https://img.shields.io/badge/Status-Historical%20fork-64748b)
 
+## Historical compatibility
 
-Stable: Currently Compatible with <b>KIK 11.33.0.18125</b> (historical stable target)
+| Channel | Original Kik version |
+| --- | --- |
+| Stable | 11.33.0.18125 |
+| Beta | 11.22.1.1600 |
 
-Beta: Currently Compatible with <b>KIK 11.22.1.1600</b> (historical beta target)
+Current Android and Kik compatibility has not been verified.
 
-Original feature list:
+## Original feature list
 
-Accounts
+### Accounts
 * **BETA** Multiple account manager
 
-Chat
+### Chat
 * Fake Camera
 * Longer Camera record time
 * Block Read Receipts
 * Block Typing Receipts
 * See who's reading your messages in group chats
 
-Media
+### Media
 * Make media un-savable
 * Make media un-forwardable
 * Make video auto-loop
@@ -29,15 +33,15 @@ Media
 * Make video auto-mute
 * Remove the GIF filter
 
-Visual
+### Visual
 * Small color tweaks
 * Small text tweaks
 * Using exact dates instead of approximations like "3 minutes ago"
 
-Technical
+### Technical
 * Kik dev features (risky)
 
-Smileys
+### Smileys
 * Add someone's smiley by tapping it in chat
 * Add smiley by ID (See <a href="https://github.com/xkik-dev/XKik/wiki/Smileys">here</a> for more about that)
 * Smiley manager for added smileys
