@@ -1,6 +1,6 @@
 # XKik
 
-> Historical Xposed module for Kik. Preserved for reference; the compatibility information and features below describe the original project, not current Kik or Android support. Original upstream: [xkik-dev/XKik](https://github.com/xkik-dev/XKik). See [LICENSE](LICENSE) for GPL-3.0 terms.
+> Historical Xposed module for Kik. Preserved for reference; the compatibility information and features below describe the original project, not current Kik or Android support. Original upstream: `xkik-dev/XKik` (no longer accessible through GitHub at the time of review); see the preserved [motatoes/XKik fork](https://github.com/motatoes/XKik). See [LICENSE](LICENSE) for GPL-3.0 terms.
 
 ![Android](https://img.shields.io/badge/Android-Xposed-3DDC84) ![Status](https://img.shields.io/badge/Status-Historical%20fork-64748b)
 
@@ -49,7 +49,7 @@ Current Android and Kik compatibility has not been verified.
 
 ### Smileys
 * Add someone's smiley by tapping it in chat
-* Add smiley by ID (See <a href="https://github.com/xkik-dev/XKik/wiki/Smileys">here</a> for more about that)
+* Add smiley by ID
 * Smiley manager for added smileys
 
 ## Attribution
