@@ -1,12 +1,15 @@
-# XKik [![Build Status](https://travis-ci.org/xkik-dev/XKik.svg?branch=master)](https://travis-ci.org/xkik-dev/XKik)
+# XKik
+
+> Historical Xposed module for Kik. Preserved for reference; the compatibility information and features below describe the original project, not current Kik or Android support. Original upstream: [xkik-dev/XKik](https://github.com/xkik-dev/XKik). See [LICENSE](LICENSE) for GPL-3.0 terms.
+
 Tweaks for Kik using Xposed framework
 
 
-Stable: Currently Compatible with <b>KIK 11.33.0.18125</b> (latest)
+Stable: Currently Compatible with <b>KIK 11.33.0.18125</b> (historical stable target)
 
-Beta: Currently Compatible with <b>KIK 11.22.1.1600</b> (old)
+Beta: Currently Compatible with <b>KIK 11.22.1.1600</b> (historical beta target)
 
-Current tweaks available:
+Original feature list:
 
 Accounts
 * **BETA** Multiple account manager
